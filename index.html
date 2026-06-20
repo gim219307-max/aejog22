@@ -1,37 +1,125 @@
 <!DOCTYPE html>
+
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MY PROFILE</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>애정이、</title>
+
+<style>
+@font-face {
+    font-family: 'DungGeunMo';
+    src: url('./DungGeunMo.woff2') format('woff2'),
+         url('./DungGeunMo.woff') format('woff');
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'DungGeunMo', sans-serif;
+    background:#fff7fb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:420px;
+    background:white;
+    padding:40px 25px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.rosette{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.profile{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+.intro{
+    color:#666;
+    margin-bottom:25px;
+}
+
+.links{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.links a{
+    text-decoration:none;
+    color:#333;
+    background:#ffe8f2;
+    padding:14px;
+    border-radius:15px;
+    transition:0.2s;
+}
+
+.links a:hover{
+    transform:translateY(-2px);
+}
+
+footer{
+    margin-top:25px;
+    color:#999;
+    font-size:14px;
+}
+</style>
+
 </head>
+
 <body>
-    <div class="container">
 
-        <div class="rosette">
-            🎀
-        </div>
+<div class="container">
 
-        <img src="profile.jpg" alt="프로필 사진" class="profile">
+```
+<div class="rosette">🎀</div>
 
-        <h1>애정이、</h1>
+<img src="profile.jpg" alt="프로필 사진" class="profile">
 
-        <p class="intro">
-            온갖 거 다 하는 잡탕 계정
-        </p>
+<h1>애정이、</h1>
 
-        <div class="links">
-            <a href="#" target="_blank">🐰 Twitter</a>
-            <a href="#" target="_blank">🩰 Instagram</a>
-            <a href="#" target="_blank">🧸 Portfolio</a>
-            <a href="#" target="_blank">💌 Contact</a>
-        </div>
+<p class="intro">
+    온갖 거 다 하는 잡탕 계정
+</p>
 
-        <footer>
-            made with 🎀
-        </footer>
+<div class="links">
+    <a href="https://twitter.com/" target="_blank">🐰 Twitter</a>
 
-    </div>
+    <a href="https://instagram.com/" target="_blank">🩰 Instagram</a>
+
+    <a href="https://your-portfolio-link.com" target="_blank">🧸 Portfolio</a>
+
+    <a href="mailto:your@email.com">💌 Contact</a>
+</div>
+
+<footer>
+    made with 🎀
+</footer>
+```
+
+</div>
+
 </body>
 </html>
